@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 3001 --webpack",
-    "build": "next build --webpack",
+    "dev": "node init && next dev -p 3001 --webpack",
+    "build": "node init && next build --webpack",
     "clean": "node -e \"require('fs').rmSync('.next',{recursive:true,force:true})\"",
-    "start": "next start",
+    "start": "node init && next start",
     "lint": "eslint"
   },
   "dependencies": {
